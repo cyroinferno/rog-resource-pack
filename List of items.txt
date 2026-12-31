@@ -1,0 +1,177 @@
+~~LIST OF ITEMS, CUSTOM ROLE DATA~~
+
+
+NUMBERS FOR EACH PLAYER:
+
+<> Nyx: 1-50
+
+<> Midnighterknight: 51-100
+
+<> Arthur: 101-150
+
+<> Misfit 151-200
+
+<> Risette 201-250
+
+<> Etheriae 251-300
+
+<> Blackbonnie 301-350
+
+<> JJking 351-400
+
+<> Polly 401-450
+
+<> Zeizan 451-500
+
+<> Somee 501-550
+
+<> Cyro 551-600
+
+<> Hungry Hermits 700-750
+
+ITEM LIST:
+
+~carved_pumpkin:
+1 - Scar's bighaty
+2 - Nyx's sunglasses
+3 - Mid's Deadpool hat
+4 - birthday crown
+66 - Axolotl hat
+67 - zeizan's fedora
+101 - arth's azeleabush
+251 - bronze medal
+252 - silver medal
+253 - gold medal
+254 - samauri helmet
+255 - 2025 roglympics bronze medal
+256 - 2025 roglympics silver medal
+257 - 2025 roglympics gold medal
+301 - bonnie head
+302 - fredbear head
+401 - polly's witch hat
+551 - Cyro's goggles
+700 - HH bandana
+701 - HH toque
+702 - HH phone
+703 - HH phone (horizontal)
+
+~honey_bottle:
+1 - magic mug
+
+~totem_of_undying:
+1 - Nyx's token
+
+~iron_nugget:
+101 - arthur's nett hier sign
+201 - risette's cupcakes
+202 - risette's cupcakes type 2
+203 - risette's sandwiches
+204 - risette's donuts
+251 - Hide & seek key
+351 - Jj's graffiti
+553 - Single Blue Balloon
+554 - Triple Blue Balloon
+555 - Single Green Balloon
+556 - Triple Green Balloon
+557 - Single Purple Balloon
+558 - Triple Purple Balloon
+559 - Single Red Balloon
+560 - Triple Red Balloon
+561 - Single Yellow Balloon
+562 - Triple Yellow Balloon
+705 - Locked Slot
+
+~iron_sword:
+201 - risette's disappointing sword
+
+~bow:
+1 - dragon bow
+151 - edhril's bow
+
+~Arrow:
+1 - firebolt
+
+~bundle:
+1 - basic ROG CCG pack
+2 - rare ROG CCG pack
+3 - silver ROG CCG pack
+4 - gold ROG CCG pack
+5 - legendary ROG CCG pack
+6 - deluxe ROG CCG pack
+
+~paper:
+1 - The Architect ROG CCG basic card
+2 - The King ROG CCG basic card
+3 - The Gravekeeper ROG CCG basic card
+4 - Barry Tripple ROG CCG basic card
+5 - Caelena Aequoreus ROG CCG basic card
+6 - Holly Kyteler ROG CCG basic card
+7 - Unknown(arthur) ROG CCG basic card
+8 - Zindiana Jones ROG CCG basic card
+9 - Illumnia Dragneel ROG CCG basic card
+10 - Watcher ROG CCG basic card
+11 - Caspian ROG CCG basic card
+12 - Risette Aistere De La Clairière ROG CCG basic card
+13 - Raton Delabrasserie ROG CCG basic card
+14 - Nyx Duskbreaker ROG CCG basic card
+15 - Luani of Silverdale ROG CCG basic card
+16 - Edhril Dôr ROG CCG basic card
+17 - Beth Dymphna ROG CCG basic card
+18 - Sammy ROG CCG basic card
+19 - The King ROG CCG rare card
+20 - Raton Delabrasserie ROG CCG rare card
+21 - Beth Dymphna ROG CCG rare card
+22 - Edhril Dôr ROG CCG rare card
+23 - City Square ROG CCG basic card
+24 - Dragon Bow ROG CCG basic card
+25 - Sickle ROG CCG basic card
+26 - Caelum ROG CCG basic card
+27 - Oreiades ROG CCG basic card
+28 - Reynard Wilgrim ROG CCG basic card
+
+
+~netherite_axe:
+1 - sickle
+
+~netherite_sword:
+66 - katana
+67 - hermitstaff
+68 - scythe
+201 - risette's fairy sword
+
+~shield:
+0 - The default of the normal shield model/texture
+1 - bookshield
+251 - eth's what happened to my life
+
+~nether_star:
+51 - coin
+
+~copper_ingot~
+251 - ethgraffiti
+252 - "mooned" graffiti
+253 - eth's koitos station sign
+254 - joke tag for eth's shop
+255 - pluvio aproved graffiti
+256 - pro grass poster
+257 - pro mycelium poster
+552 - roglympic torch
+
+~cooked_porkchop~
+251 - big popcorn
+252 - big cookie
+253 - big cod
+254 - big blueberry
+
+~pumpkin_pie~
+201 - risette's pumpkin pie
+251 - eth's pumpkin pie
+
+~spider_eye~
+1 - chilli chip plushie
+
+~wooden_sword~
+704 - HH broom
+
+~potion~
+251 - eth's kelp tea

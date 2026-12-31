@@ -1,0 +1,68 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/copper_ingot"
+    },
+    "entries": [
+      {
+        "threshold": 251,
+        "model": {
+          "type": "minecraft:model",
+          "model": "rog:item/ethgraffiti"
+        }
+      },
+      {
+        "threshold": 252,
+        "model": {
+          "type": "minecraft:model",
+          "model": "rog:item/mooned"
+        }
+      },
+      {
+        "threshold": 253,
+        "model": {
+          "type": "minecraft:model",
+          "model": "rog:item/koitos"
+        }
+      },
+      {
+        "threshold": 254,
+        "model": {
+          "type": "minecraft:model",
+          "model": "rog:item/joketag"
+        }
+      },
+      {
+        "threshold": 255,
+        "model": {
+          "type": "minecraft:model",
+          "model": "rog:item/pluvapproved"
+        }
+      },
+      {
+        "threshold": 256,
+        "model": {
+          "type": "minecraft:model",
+          "model": "rog:item/prograss"
+        }
+      },
+      {
+        "threshold": 257,
+        "model": {
+          "type": "minecraft:model",
+          "model": "rog:item/promyc"
+        }
+      },
+      {
+        "threshold": 552,
+        "model": {
+          "type": "minecraft:model",
+          "model": "rog:item/torch"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "fallback": {
+      "type": "model",
+      "model": "minecraft:block/carved_pumpkin"
+    },
+    "entries": [
+      {
+        "threshold": 2,
+        "model": {
+          "type": "model",
+          "model": "rog:item/sun"
+        }
+      },
+      {
+        "threshold": 3,
+        "model": {
+          "type": "model",
+          "model": "rog:item/dpcap"
+        }
+      },
+      {
+        "threshold": 4,
+        "model": {
+          "type": "model",
+          "model": "rog:item/bcrown"
+        }
+      },
+      {
+        "threshold": 5,
+        "model": {
+          "type": "model",
+          "model": "rog:item/starmor_stand"
+        }
+      },
+      {
+        "threshold": 66,
+        "model": {
+          "type": "model",
+          "model": "rog:item/axohat"
+        }
+      },
+      {
+        "threshold": 67,
+        "model": {
+          "type": "model",
+          "model": "rog:item/fedora"
+        }
+      },
+      {
+        "threshold": 101,
+        "model": {
+          "type": "model",
+          "model": "rog:item/azeleabush"
+        }
+      },
+      {
+        "threshold": 251,
+        "model": {
+          "type": "model",
+          "model": "rog:item/bronzemedal"
+        }
+      },
+      {
+        "threshold": 252,
+        "model": {
+          "type": "model",
+          "model": "rog:item/silvermedal"
+        }
+      },
+      {
+        "threshold": 253,
+        "model": {
+          "type": "model",
+          "model": "rog:item/goldmedal"
+        }
+      },
+      {
+        "threshold": 254,
+        "model": {
+          "type": "model",
+          "model": "rog:item/samhelmet"
+        }
+      },
+      {
+        "threshold": 255,
+        "model": {
+          "type": "model",
+          "model": "rog:item/bronzemedal2"
+        }
+      },
+      {
+        "threshold": 256,
+        "model": {
+          "type": "model",
+          "model": "rog:item/silvermedal2"
+        }
+      },
+      {
+        "threshold": 257,
+        "model": {
+          "type": "model",
+          "model": "rog:item/goldmedal2"
+        }
+      },
+      {
+        "threshold": 301,
+        "model": {
+          "type": "model",
+          "model": "rog:item/bonnie"
+        }
+      },
+      {
+        "threshold": 302,
+        "model": {
+          "type": "model",
+          "model": "rog:item/fredbear"
+        }
+      },
+      {
+        "threshold": 401,
+        "model": {
+          "type": "model",
+          "model": "rog:item/witchhat"
+        }
+      },
+      {
+        "threshold": 451,
+        "model": {
+          "type": "model",
+          "model": "rog:item/wonka"
+        }
+      },
+      {
+        "threshold": 551,
+        "model": {
+          "type": "model",
+          "model": "rog:item/cgoggles"
+        }
+        },
+       {
+        "threshold": 601,
+        "model": {
+          "type": "model",
+          "model": "rog:item/secondhead"
+        }
+      },
+      {
+        "threshold": 700,
+        "model": {
+          "type": "model",
+          "model": "hh:item/bandana"
+        }
+      },
+      {
+        "threshold": 701,
+        "model": {
+          "type": "model",
+          "model": "hh:item/toque"
+        }
+      },
+      {
+        "threshold": 702,
+        "model": {
+          "type": "model",
+          "model": "hh:item/phone"
+        }
+      },
+      {
+        "threshold": 703,
+        "model": {
+          "type": "model",
+          "model": "hh:item/phone2"
+        }
+      }
+    ]
+  }
+}

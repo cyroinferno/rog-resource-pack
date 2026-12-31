@@ -1,0 +1,40 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "fallback": {
+      "type": "model",
+      "model": "minecraft:item/netherite_sword"
+    },
+    "entries": [
+      {
+        "threshold": 66,
+        "model": {
+          "type": "model",
+          "model": "rog:item/katana"
+        }
+      },
+      {
+        "threshold": 67,
+        "model": {
+          "type": "model",
+          "model": "rog:item/hermitstaff"
+        }
+      },
+      {
+        "threshold": 68,
+        "model": {
+          "type": "model",
+          "model": "rog:item/scythe"
+        }
+      },
+      {
+        "threshold": 201,
+        "model": {
+          "type": "model",
+          "model": "rog:item/fairys"
+        }
+      }
+    ]
+  }
+}
