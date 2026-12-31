@@ -32,7 +32,6 @@ NUMBERS FOR EACH PLAYER:
 ITEM LIST:
 
 ~carved_pumpkin:
-1 - Scar's bighaty
 2 - Nyx's sunglasses
 3 - Mid's Deadpool hat
 4 - birthday crown
