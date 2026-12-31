@@ -1,7 +1,7 @@
 {
   "pack": {
     "min_format": [84, 0],
-    "max_format": [88, 0],
-    "description": "a texture pack for the og server (26.2)"
+    "max_format": [97, 1],
+    "description": "a texture pack for the og server (26.3)"
   }
 }
