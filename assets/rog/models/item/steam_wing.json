@@ -1,6 +1,6 @@
 {
 	"parent": "minecraft:item/generated",
 	"textures": {
-	   "layer0: "rog:item/steam_wing"
+	   "layer0": "rog:item/steam_wing"
 	}
 }
