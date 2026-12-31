@@ -2,7 +2,7 @@
 
 The custom item resource pack for the ROG server, Minecraft Java Edition.
 
-- **Version:** 26.3.1 (for Minecraft 26.3; 26.2 still loads it)
+- **Version:** 26.4.1.1 (for Minecraft 26.2 to 26.4.1)
 - **Item numbers:** see [List of items.txt](List%20of%20items.txt)
 
 ## Folders
@@ -15,7 +15,7 @@ The custom item resource pack for the ROG server, Minecraft Java Edition.
 
 ## Version numbers
 
-Release tags are the newest Minecraft version the pack supports, then the pack's revision number for that version. For example, `26.3.1` is the first revision for Minecraft 26.3, and the next one is `26.3.2`.
+Release tags are the newest Minecraft version the pack supports, then the pack's revision number for that version. For example, `26.4.1.1` is the first revision for Minecraft 26.4.1, and the next one is `26.4.1.2`.
 
 ## Building the zip
 
