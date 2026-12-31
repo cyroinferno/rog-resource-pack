@@ -2,7 +2,7 @@
 
 The custom item resource pack for the ROG server, Minecraft Java Edition.
 
-- **Version:** ROG_RP_26.3-1 (for Minecraft 26.3; 26.2 still loads it)
+- **Version:** 26.3.1 (for Minecraft 26.3; 26.2 still loads it)
 - **Item numbers:** see [List of items.txt](List%20of%20items.txt)
 
 ## Folders
@@ -12,6 +12,10 @@ The custom item resource pack for the ROG server, Minecraft Java Edition.
 | `assets/minecraft/items` | Connects each custom model data number to its model |
 | `assets/rog` | ROG items, models, equipment and textures |
 | `assets/hh` | Hungry Hermits items, models and textures (numbers 700-750) |
+
+## Version numbers
+
+Release tags are the newest Minecraft version the pack supports, then the pack's revision number for that version. For example, `26.3.1` is the first revision for Minecraft 26.3, and the next one is `26.3.2`.
 
 ## Building the zip
 
