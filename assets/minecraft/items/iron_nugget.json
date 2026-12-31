@@ -1,0 +1,146 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "fallback": {
+      "type": "model",
+      "model": "minecraft:item/iron_nugget"
+    },
+    "entries": [
+      {
+        "threshold": 101,
+        "model": {
+          "type": "model",
+          "model": "rog:item/netthier"
+        }
+      },
+      {
+        "threshold": 201,
+        "model": {
+          "type": "model",
+          "model": "rog:item/cupcake"
+        }
+      },
+      {
+        "threshold": 202,
+        "model": {
+          "type": "model",
+          "model": "rog:item/cupcake2"
+        }
+      },
+      {
+        "threshold": 203,
+        "model": {
+          "type": "model",
+          "model": "rog:item/sandwich"
+        }
+      },
+      {
+        "threshold": 204,
+        "model": {
+          "type": "model",
+          "model": "rog:item/donuts"
+        }
+      },
+      {
+        "threshold": 251,
+        "model": {
+          "type": "model",
+          "model": "rog:item/hskey"
+        }
+      },
+      {
+        "threshold": 351,
+        "model": {
+          "type": "model",
+          "model": "rog:item/jjgraffiti"
+        }
+      },
+      {
+        "threshold": 501,
+        "model": {
+          "type": "model",
+          "model": "rog:item/hanukia"
+        }
+      },
+ {
+        "threshold": 553,
+        "model": {
+          "type": "model",
+          "model": "rog:item/blueballoon"
+        }
+      },
+ {
+        "threshold": 554,
+        "model": {
+          "type": "model",
+          "model": "rog:item/blueballoon3"
+        }
+      },
+{
+        "threshold": 555,
+        "model": {
+          "type": "model",
+          "model": "rog:item/greenballoon"
+        }
+      },
+{
+        "threshold": 556,
+        "model": {
+          "type": "model",
+          "model": "rog:item/greenballoon3"
+        }
+      },
+{
+        "threshold": 557,
+        "model": {
+          "type": "model",
+          "model": "rog:item/purpleballoon"
+        }
+      },
+{
+        "threshold": 558,
+        "model": {
+          "type": "model",
+          "model": "rog:item/purpleballoon3"
+        }
+      },
+{
+        "threshold": 559,
+        "model": {
+          "type": "model",
+          "model": "rog:item/redballoon"
+        }
+      },
+{
+        "threshold": 560,
+        "model": {
+          "type": "model",
+          "model": "rog:item/redballoon3"
+        }
+      },
+{
+        "threshold": 561,
+        "model": {
+          "type": "model",
+          "model": "rog:item/yellowballoon"
+        }
+      },
+{
+        "threshold": 562,
+        "model": {
+          "type": "model",
+          "model": "rog:item/yellowballoon3"
+        }
+},
+{
+        "threshold": 705,
+        "model": {
+          "type": "model",
+          "model": "hh:item/locked_slot"
+        }
+
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "layers": {
+    "wings": [
+	{
+    "texture": "rog:steam_wing"
+  	}
+    ]
+  }
+}

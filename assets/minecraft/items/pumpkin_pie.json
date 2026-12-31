@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "fallback": {
+      "type": "model",
+      "model": "minecraft:item/pumpkin_pie"
+    },
+    "entries": [
+      {
+        "threshold": 201,
+        "model": {
+          "type": "model",
+          "model": "rog:item/pumpkinpie"
+        }
+      },
+      {
+        "threshold": 251,
+        "model": {
+          "type": "model",
+          "model": "rog:item/ppie"
+        }
+      }
+    ]
+  }
+}
