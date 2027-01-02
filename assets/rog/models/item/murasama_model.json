@@ -2,10 +2,10 @@
 	"format_version": "26.3",
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "murasama:item/murasamablade",
-		"1": "murasama:item/lightningmurasama",
-		"2": "murasama:item/firemurasama",
-		"particle": "murasama:item/murasamablade"
+		"0": "rog:item/murasamablade",
+		"1": "rog:item/lightningmurasama",
+		"2": "rog:item/firemurasama",
+		"particle": "rog:item/murasamablade"
 	},
 	"elements": [
 		{

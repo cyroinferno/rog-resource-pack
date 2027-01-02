@@ -1,6 +1,19 @@
 {
   "model": {
-    "type": "model",
-    "model": "rog:item/luani"
+    "type": "select",
+    "property": "display_context",
+    "cases": [
+      {
+        "when": "gui",
+        "model": {
+          "type": "model",
+          "model": "rog:item/murasama"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "model",
+      "model": "rog:item/murasama_model"
+    }
   }
 }
