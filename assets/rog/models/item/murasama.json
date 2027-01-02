@@ -1,0 +1,42 @@
+{
+	"format_version": "26.3",
+	"parent": "minecraft:item/handheld",
+	"textures": {
+		"layer0": "rog:item/murasama"
+	},
+	"gui_light": "front",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [0, 90, 0],
+			"translation": [0, 8.38, -1.94],
+			"scale": [1.7, 1.7, 0.7]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [0, -90, -30],
+			"translation": [0, 8.88, 2.56],
+			"scale": [1.7, 1.7, 0.7]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 90, 0],
+			"translation": [1.13, 9.07, 0.63],
+			"scale": [1.36, 1.36, 0.6]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, -90, 0],
+			"translation": [1.13, 9.07, 0.63],
+			"scale": [1.36, 1.36, 0.6]
+		},
+		"ground": {
+			"translation": [0, 4.5, 0],
+			"scale": [2, 1, 1.2]
+		},
+		"gui": {
+			"translation": [0, 7, 0],
+			"scale": [2.3, 2.3, 2.3]
+		},
+		"fixed": {
+			"rotation": [0, -180, 0],
+			"scale": [1.5, 1.5, 1]
+		}
+	}
+}

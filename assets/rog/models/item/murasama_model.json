@@ -1,0 +1,190 @@
+{
+	"format_version": "26.3",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "murasama:item/murasamablade",
+		"1": "murasama:item/lightningmurasama",
+		"2": "murasama:item/firemurasama",
+		"particle": "murasama:item/murasamablade"
+	},
+	"elements": [
+		{
+			"from": [7.5, 5.75, 6.5],
+			"to": [8.5, 13.75, 9],
+			"rotation": {"angle": -5, "axis": "x", "origin": [8, 8.25, 7.5]},
+			"faces": {
+				"north": {"uv": [5.5, 5.5, 6, 9.5], "texture": "#0"},
+				"east": {"uv": [0, 0, 1.5, 4], "texture": "#0"},
+				"south": {"uv": [0, 6, 0.5, 10], "texture": "#0"},
+				"west": {"uv": [1.5, 0, 3, 4], "texture": "#0"},
+				"up": {"uv": [3.5, 6, 4, 7.5], "texture": "#0"},
+				"down": {"uv": [4, 6, 4.5, 7.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7.5, 13.64192, 6.02445],
+			"to": [8.5, 16.84192, 8.52445],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 16.34192, 7.02445]},
+			"faces": {
+				"north": {"uv": [6.5, 1, 7, 2.5], "texture": "#0"},
+				"east": {"uv": [5.5, 2.5, 7, 4], "texture": "#0"},
+				"south": {"uv": [6, 6.5, 6.5, 8], "texture": "#0"},
+				"west": {"uv": [5.5, 4, 7, 5.5], "texture": "#0"},
+				"up": {"uv": [6.5, 6.5, 7, 8], "texture": "#0"},
+				"down": {"uv": [7, 1, 7.5, 2.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7.5, 16.74677, 6.20367],
+			"to": [8.5, 22.94677, 8.70367],
+			"rotation": {"angle": 5, "axis": "x", "origin": [8, 18.84677, 7.20367]},
+			"faces": {
+				"north": {"uv": [0.5, 6, 1, 9], "texture": "#0"},
+				"east": {"uv": [3, 0, 4.5, 3], "texture": "#0"},
+				"south": {"uv": [1, 6, 1.5, 9], "texture": "#0"},
+				"west": {"uv": [3, 3, 4.5, 6], "texture": "#0"},
+				"up": {"uv": [3, 7, 3.5, 8.5], "texture": "#0"},
+				"down": {"uv": [7, 4, 7.5, 5.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7.5, 22.93916, 7.87798],
+			"to": [8.5, 25.93916, 8.87798],
+			"rotation": {"angle": 5, "axis": "x", "origin": [8, 20.83916, 7.37798]},
+			"faces": {
+				"north": {"uv": [1.5, 7, 2, 8.5], "texture": "#0"},
+				"east": {"uv": [2, 7, 2.5, 8.5], "texture": "#0"},
+				"south": {"uv": [2.5, 7, 3, 8.5], "texture": "#0"},
+				"west": {"uv": [7, 2.5, 7.5, 4], "texture": "#0"},
+				"up": {"uv": [4, 7.5, 4.5, 8], "texture": "#0"},
+				"down": {"uv": [7.5, 4, 8, 4.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7.55, 22.46845, 7.48244],
+			"to": [8.45, 25.81845, 8.38244],
+			"rotation": {"angle": 32, "axis": "x", "origin": [7.95, 24.34345, 7.98244]},
+			"faces": {
+				"north": {"uv": [7, 6.5, 7.5, 8], "texture": "#0"},
+				"east": {"uv": [7.5, 1, 8, 2.5], "texture": "#0"},
+				"south": {"uv": [7.5, 2.5, 8, 4], "texture": "#0"},
+				"west": {"uv": [3.5, 7.5, 4, 9], "texture": "#0"},
+				"up": {"uv": [4.5, 7.5, 5, 8], "texture": "#0"},
+				"down": {"uv": [7.5, 4.5, 8, 5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7.55, 22.46845, 8.38244],
+			"to": [8.45, 24.01845, 9.48244],
+			"rotation": {"angle": 32, "axis": "x", "origin": [7.95, 24.34345, 7.98244]},
+			"faces": {
+				"north": {"uv": [5, 7.5, 5.5, 8], "texture": "#0"},
+				"east": {"uv": [7.5, 5, 8, 5.5], "texture": "#0"},
+				"south": {"uv": [7.5, 6.5, 8, 7], "texture": "#0"},
+				"west": {"uv": [7.5, 7, 8, 7.5], "texture": "#0"},
+				"up": {"uv": [7.5, 7.5, 8, 8], "texture": "#0"},
+				"down": {"uv": [8, 0, 8.5, 0.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [6.5, 5, 6],
+			"to": [9.5, 6, 10],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7.5, 5, 6.5]},
+			"faces": {
+				"north": {"uv": [6.5, 0, 8, 0.5], "texture": "#0"},
+				"east": {"uv": [6, 5.5, 8, 6], "texture": "#0"},
+				"south": {"uv": [6.5, 0.5, 8, 1], "texture": "#0"},
+				"west": {"uv": [6, 6, 8, 6.5], "texture": "#0"},
+				"up": {"uv": [0, 4, 1.5, 6], "texture": "#0"},
+				"down": {"uv": [1.5, 4, 3, 6], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7, 0, 7],
+			"to": [9, 5, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0, 7]},
+			"faces": {
+				"north": {"uv": [4.5, 0, 5.5, 2.5], "texture": "#0"},
+				"east": {"uv": [4.5, 2.5, 5.5, 5], "texture": "#0"},
+				"south": {"uv": [4.5, 5, 5.5, 7.5], "texture": "#0"},
+				"west": {"uv": [5.5, 0, 6.5, 2.5], "texture": "#0"},
+				"up": {"uv": [1.5, 6, 2.5, 7], "texture": "#0"},
+				"down": {"uv": [2.5, 6, 3.5, 7], "texture": "#0"}
+			}
+		},
+		{
+			"name": "particles",
+			"shade": false,
+			"light_emission": 15,
+			"from": [7, 6, 4],
+			"to": [9, 26, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 8, 8]},
+			"faces": {
+				"north": {"uv": [8, 0, 9, 10], "texture": "#1"},
+				"east": {"uv": [0, 0, 4, 10], "texture": "#1"},
+				"south": {"uv": [9, 0, 10, 10], "texture": "#1"},
+				"west": {"uv": [4, 0, 8, 10], "texture": "#1"},
+				"up": {"uv": [0, 10, 1, 14], "texture": "#1"},
+				"down": {"uv": [10, 0, 11, 4], "texture": "#1"}
+			}
+		},
+		{
+			"name": "firekakoyto",
+			"shade": false,
+			"light_emission": 15,
+			"from": [7.75, 6, 3],
+			"to": [8.25, 16, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 6, 7]},
+			"faces": {
+				"north": {"uv": [5, 0, 5.5, 5], "texture": "#2"},
+				"east": {"uv": [0, 0, 5, 5], "texture": "#2"},
+				"south": {"uv": [5, 5, 5.5, 10], "texture": "#2"},
+				"west": {"uv": [0, 5, 5, 10], "texture": "#2"},
+				"up": {"uv": [5.5, 0, 6, 5], "texture": "#2"},
+				"down": {"uv": [5.5, 5, 6, 10], "texture": "#2"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, 3.75, 0]
+		},
+		"firstperson_righthand": {
+			"translation": [1.5, 3.5, 0],
+			"scale": [0.7, 0.7, 0.7]
+		},
+		"firstperson_lefthand": {
+			"translation": [1.5, 3.5, 0],
+			"scale": [0.7, 0.7, 0.7]
+		},
+		"ground": {
+			"translation": [0, 4.5, 0]
+		},
+		"fixed": {
+			"rotation": [-90, 45, 90],
+			"translation": [3.5, -3.5, 0]
+		},
+		"on_shelf": {
+			"rotation": [-90, 90, 90],
+			"translation": [0.75, -5.5, 0]
+		}
+	},
+	"groups": [
+		{
+			"name": "bladee",
+			"origin": [8, 8.25, 7.5],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2, 3, 4, 5]
+		},
+		{
+			"name": "ruchka",
+			"origin": [7.5, 5, 6.5],
+			"scope": 0,
+			"color": 0,
+			"children": [6, 7]
+		},
+		8,
+		9
+	]
+}
