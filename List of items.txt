@@ -137,6 +137,7 @@ ITEM LIST:
 67 - hermitstaff
 68 - scythe
 201 - risette's fairy sword
+452 - murasama
 
 ~shield:
 0 - The default of the normal shield model/texture

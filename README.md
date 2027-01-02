@@ -2,7 +2,7 @@
 
 The custom item resource pack for the ROG server, Minecraft Java Edition.
 
-- **Version:** 26.4.1.1 (for Minecraft 26.2 to 26.4.1)
+- **Version:** 26.4.1.2 (for Minecraft 26.2 to 26.4.1)
 - **Item numbers:** see [List of items.txt](List%20of%20items.txt)
 
 ## Folders

@@ -34,6 +34,26 @@
           "type": "model",
           "model": "rog:item/fairys"
         }
+      },
+      {
+        "threshold": 452,
+        "model": {
+          "type": "select",
+          "property": "display_context",
+          "cases": [
+            {
+              "when": "gui",
+              "model": {
+                "type": "model",
+                "model": "rog:item/murasama"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "model",
+            "model": "rog:item/murasama_model"
+          }
+        }
       }
     ]
   }
